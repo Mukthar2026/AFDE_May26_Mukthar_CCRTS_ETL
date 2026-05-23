@@ -1,0 +1,7 @@
+user_id,name,email,phone,created_at,total_assigned
+128c794b-f21f-45be-addd-7ac98a7ab384,Ben Carter,agent2@complainttracker.com,+91-9876500001,2026-05-21 14:26:06,37
+144af525-496b-4af5-9ce8-f4ea3215e38f,Daniel Osei,agent4@complainttracker.com,+91-9876500003,2026-05-21 14:26:06,43
+418fa85d-2158-4d26-8ad1-5b5d2efb8e05,Alice Nguyen,agent1@complainttracker.com,+91-9876500000,2026-05-21 14:26:06,58
+6fa30e84-01b3-4b0a-8b78-9b7706829841,Clara Mendes,agent3@complainttracker.com,+91-9876500002,2026-05-21 14:26:06,68
+dd61876c-f468-4e98-b88c-a4296e7a7a7c,Eva Kowalski,agent5@complainttracker.com,+91-9876500004,2026-05-21 14:26:06,46
+dfa9bd06-d5a5-4b05-bfb9-259a95021a61,John Agent,agent@complainttracker.com,+91-9876543210,2026-05-21 14:25:18,0

@@ -1,0 +1,115 @@
+feedback_id,complaint_id,rating,comments,customer_name,complaint_number
+1,a92a393c-54da-4faa-afcd-129697e5b1e2,3,Resolved but took longer than expected.,Ritu Saxena,CMP-202506-5001
+2,c03c12ff-cb2c-43ce-88c5-c1d924ec46c8,5,Issue resolved promptly.,Ritu Saxena,CMP-202506-5009
+3,338f34b9-f464-4b9f-bc0a-83e4ae0678f2,5,Issue resolved promptly.,Meena Iyer,CMP-202506-5012
+4,5462ffb3-a5df-4531-8990-a78a5f2e17ef,4,Issue resolved promptly.,Meena Iyer,CMP-202506-5017
+5,9cd2fcbb-d28d-47c0-b74b-859bfedd53c0,3,Resolved but took longer than expected.,Vikram Mehta,CMP-202506-5018
+6,533a4349-4f79-48b9-af79-1ad35fd38e34,5,Issue resolved promptly.,Sunita Patel,CMP-202506-5020
+7,4c6be5a2-13c4-4a8a-a9a3-6b2c41f9f7e9,5,Issue resolved promptly.,Anita Singh,CMP-202507-5028
+8,7f54ec1f-d81e-4cf2-87b7-91f81aecccd8,3,Resolved but took longer than expected.,Amit Kumar,CMP-202507-5029
+9,64be85a0-32fc-4a73-a8a6-6fc2e8890153,2,Not satisfied with the resolution.,Meena Iyer,CMP-202507-5032
+10,e39cf7c1-cc87-4e57-a31d-e81016439a80,1,Not satisfied with the resolution.,Pooja Agarwal,CMP-202507-5039
+11,eacf87ef-1831-4e6b-848a-e0bd3d4a763d,1,Not satisfied with the resolution.,Arun Mishra,CMP-202507-5040
+12,5dacde99-3ff5-41d7-9d6d-8322d07c20b8,1,Not satisfied with the resolution.,Priya Sharma,CMP-202507-5042
+13,2d537462-8fa0-4f42-bf4e-145f8a23678e,2,Not satisfied with the resolution.,Rahul Gupta,CMP-202507-5043
+14,329ecd78-4dfd-417a-9324-89aae5b52015,5,Issue resolved promptly.,Neha Joshi,CMP-202507-5044
+15,80309335-dcc2-42ef-ba88-9eb0a79e5005,4,Issue resolved promptly.,Rajesh Nair,CMP-202508-5045
+16,af51c5e8-eae1-43f7-a917-f9e7e2e10c86,5,Issue resolved promptly.,Rajesh Nair,CMP-202508-5047
+17,e60682d1-c308-40df-b255-5936b8c9db1f,2,Not satisfied with the resolution.,Arun Mishra,CMP-202508-5053
+18,d028afb1-135d-4138-ac29-4a5bb2b0acda,1,Not satisfied with the resolution.,Arun Mishra,CMP-202508-5060
+19,3fcfaf07-2bcc-4f68-b35a-41c3c025af6b,3,Resolved but took longer than expected.,Vikram Mehta,CMP-202508-5061
+20,f69548ed-8922-4e2e-85f0-55e566a24a6c,4,Issue resolved promptly.,Priya Sharma,CMP-202508-5065
+21,8031784b-2bf4-49f1-afd0-45c2e1a250d9,5,Issue resolved promptly.,Neha Joshi,CMP-202509-5069
+22,c1127aea-387f-4e37-a5a4-2f6a90c577da,5,Issue resolved promptly.,Amit Kumar,CMP-202509-5071
+23,59a76da3-51de-4bd7-8f0a-9c440024e954,3,Resolved but took longer than expected.,Geeta Chandra,CMP-202509-5072
+24,61aa94ca-d863-4adc-8a82-f342aa329a58,2,Not satisfied with the resolution.,Arun Mishra,CMP-202509-5075
+25,0def7689-f746-495f-af75-d29deb445983,4,Issue resolved promptly.,Suresh Pillai,CMP-202509-5076
+26,7190902d-a937-473f-855e-051dbfdbfefd,2,Not satisfied with the resolution.,Rahul Gupta,CMP-202509-5078
+27,980c7ce5-842e-4f3e-9f4a-1cafacdfa231,4,Issue resolved promptly.,Kavita Reddy,CMP-202509-5079
+28,f412ecc4-be16-47a0-a24a-77b4204b9e15,1,Not satisfied with the resolution.,Suresh Pillai,CMP-202509-5080
+29,01c87e81-d68f-4e8b-82df-18f3741e350f,4,Issue resolved promptly.,Vivek Srivastava,CMP-202509-5081
+30,9a1b9ed5-08f8-4122-be6f-b3fdb1becf0d,2,Not satisfied with the resolution.,Vivek Srivastava,CMP-202509-5083
+31,0011a449-3474-478b-bdca-495ef4f0ee2f,5,Issue resolved promptly.,Ritu Saxena,CMP-202509-5085
+32,cc378520-5780-49f7-ad17-bcc31416d531,5,Issue resolved promptly.,Swati Bhatt,CMP-202509-5087
+33,3ee44118-54df-42fe-82b9-b02121106330,2,Not satisfied with the resolution.,Amit Kumar,CMP-202510-5089
+34,e5671308-75ca-48d3-aa99-1f21bc7ed769,4,Issue resolved promptly.,Swati Bhatt,CMP-202510-5091
+35,8c7c0222-9764-4f47-960c-a4f54eea22c4,5,Issue resolved promptly.,Priya Sharma,CMP-202510-5092
+36,6b7f0620-e058-4734-8ac9-34097b41c53b,5,Issue resolved promptly.,Vikram Mehta,CMP-202510-5093
+37,a9deb61f-d90f-4d0b-8b95-851fb24515fb,3,Resolved but took longer than expected.,Kavita Reddy,CMP-202510-5095
+38,84b69128-0e9f-47ff-ac48-843a6e55946a,5,Issue resolved promptly.,Rahul Gupta,CMP-202510-5097
+39,1b291270-5f29-4741-a853-797456674780,4,Issue resolved promptly.,Ritu Saxena,CMP-202510-5100
+40,9c35edb2-3b9e-4f37-ab4f-821d0c6929ca,4,Issue resolved promptly.,Meena Iyer,CMP-202510-5102
+41,2fff7b94-a415-44c0-a09c-ef95bcb278b1,1,Not satisfied with the resolution.,Amit Kumar,CMP-202510-5104
+42,c130aa9a-b1fb-44f5-9611-ad06cc7d6717,4,Issue resolved promptly.,Geeta Chandra,CMP-202510-5105
+43,23cb257c-c81b-456b-98ec-586378fe718c,2,Not satisfied with the resolution.,Meena Iyer,CMP-202510-5106
+44,ef93876c-1242-441e-bfef-db2f9901fd24,5,Issue resolved promptly.,Amit Kumar,CMP-202510-5107
+45,1a3431b8-7a1e-4237-99b0-f990631df6eb,3,Resolved but took longer than expected.,Suresh Pillai,CMP-202510-5108
+46,27b5ea7b-5ceb-43b9-a915-a0ef8077b957,4,Issue resolved promptly.,Suresh Pillai,CMP-202510-5111
+47,3d4c1e3d-2668-4dd9-9dfc-b2edec8dfdfb,4,Issue resolved promptly.,Anita Singh,CMP-202511-5112
+48,ab16f912-470c-4a54-9f80-5180a44e40a9,4,Issue resolved promptly.,Neha Joshi,CMP-202511-5113
+49,23a72818-74b3-4930-9780-36acfcfd6bcc,1,Not satisfied with the resolution.,Deepak Verma,CMP-202511-5121
+50,3ff255b0-fb86-48a6-be8a-a8c0de166f3b,3,Resolved but took longer than expected.,Meena Iyer,CMP-202511-5122
+51,1bbe88ba-356d-408f-88db-350b6fce631f,4,Issue resolved promptly.,Meena Iyer,CMP-202511-5123
+52,0ab053a7-2eac-4d8f-9a92-59706f039532,4,Issue resolved promptly.,Meena Iyer,CMP-202511-5127
+53,adbca45b-1d91-489a-bc8e-f05d5230a321,2,Not satisfied with the resolution.,Sunita Patel,CMP-202511-5129
+54,7a31a097-8cf4-447d-aba2-c88ce16990a1,2,Not satisfied with the resolution.,Priya Sharma,CMP-202511-5130
+55,e327fc56-92e6-49ef-8e26-d88b1d43f00f,1,Not satisfied with the resolution.,Swati Bhatt,CMP-202511-5134
+56,487aaf57-a045-47b7-a0a0-6947a57fb436,2,Not satisfied with the resolution.,Ritu Saxena,CMP-202512-5136
+57,3f383cd0-c6c9-45f4-ba57-7eb5021043fb,3,Resolved but took longer than expected.,Geeta Chandra,CMP-202512-5140
+58,4cf087db-2a10-4229-aadb-78a21932ad2c,5,Issue resolved promptly.,Vikram Mehta,CMP-202512-5142
+59,ef52f714-c59e-4469-b1fc-b7ac305f758c,5,Issue resolved promptly.,Ritu Saxena,CMP-202512-5143
+60,12b20bd3-48bc-414f-9fdb-7e8034669451,5,Issue resolved promptly.,Meena Iyer,CMP-202512-5146
+61,d369ae70-4aae-47de-a145-28c1013c50e0,2,Not satisfied with the resolution.,Neha Joshi,CMP-202512-5149
+62,9c5ce870-8397-47b3-a055-35751cae50a1,4,Issue resolved promptly.,Arun Mishra,CMP-202512-5150
+63,bb0c8ac8-940a-4ad8-8c17-c4ff849cab63,4,Issue resolved promptly.,Swati Bhatt,CMP-202512-5155
+64,879af308-1444-41fc-ac7a-9a94f10d059f,3,Resolved but took longer than expected.,Deepak Verma,CMP-202512-5157
+65,38b28227-c633-445e-b66a-21ccbe4ccf19,1,Not satisfied with the resolution.,Vivek Srivastava,CMP-202601-5163
+66,24f41aaa-9f2b-496c-8af7-38441e3bd5f9,3,Resolved but took longer than expected.,Swati Bhatt,CMP-202601-5165
+67,16afbf71-251b-4c97-8733-53626c6fe34f,5,Issue resolved promptly.,Neha Joshi,CMP-202601-5168
+68,d93c7af2-3aab-4dc8-9e53-0703d0963989,4,Issue resolved promptly.,Geeta Chandra,CMP-202601-5169
+69,5360c3cd-bb80-41b8-b916-0344eb416c63,5,Issue resolved promptly.,Amit Kumar,CMP-202601-5170
+70,44a2db38-6300-4fd7-b18f-789957b13c5b,2,Not satisfied with the resolution.,Priya Sharma,CMP-202601-5172
+71,cd796931-7030-4963-8589-2d4119fd191e,4,Issue resolved promptly.,Kavita Reddy,CMP-202601-5174
+72,fd9cc647-0bb8-4ce5-9cf3-e67d8705de53,3,Resolved but took longer than expected.,Deepak Verma,CMP-202601-5177
+73,1e9a355d-c761-48fa-b205-906deb1900b5,2,Not satisfied with the resolution.,Kiran Desai,CMP-202602-5180
+74,cfacc67b-7396-4609-9657-e35293405300,4,Issue resolved promptly.,Kavita Reddy,CMP-202602-5181
+75,f750e4bc-2546-4e73-9b10-cb9007fac663,4,Issue resolved promptly.,Geeta Chandra,CMP-202602-5182
+76,83716b94-d1cc-4442-b975-88432cf8f7b8,4,Issue resolved promptly.,Arun Mishra,CMP-202602-5183
+77,dea45ead-a8c5-4f12-8b19-faf540b3ee59,1,Not satisfied with the resolution.,Arun Mishra,CMP-202602-5187
+78,4f3c4ea0-f063-40d9-b2fc-fe9dfa5b01d9,3,Resolved but took longer than expected.,Neha Joshi,CMP-202602-5188
+79,a8841a85-b3c2-4940-a426-387fcaa704f2,2,Not satisfied with the resolution.,Manoj Tiwari,CMP-202602-5190
+80,8ba876ea-257e-4523-8d20-854f960945a7,3,Resolved but took longer than expected.,Sunita Patel,CMP-202602-5194
+81,2cfe0a12-4a31-407b-96ca-a99a366c96c5,3,Resolved but took longer than expected.,Kavita Reddy,CMP-202602-5196
+82,80757edf-6831-40c6-bbc8-8690eb0d74bb,1,Not satisfied with the resolution.,Sunita Patel,CMP-202602-5199
+83,c495382f-c6e5-4e1f-ad3c-43f06b98523c,5,Issue resolved promptly.,Rajesh Nair,CMP-202603-5203
+84,92bf763a-6620-4a09-98ae-a69de035ec25,4,Issue resolved promptly.,Arun Mishra,CMP-202603-5204
+85,a81c0678-c95d-402a-aa17-27e0c1ebffbf,5,Issue resolved promptly.,Arun Mishra,CMP-202603-5205
+86,f5760b84-7bb3-4d79-b3e8-f060577ec406,2,Not satisfied with the resolution.,Kiran Desai,CMP-202603-5207
+87,a8df017a-0196-4ab1-b6e4-4ebb1edb9baf,3,Resolved but took longer than expected.,Rajesh Nair,CMP-202603-5210
+88,ca5ebeb5-6191-4444-8843-a5b0e3a3adc9,2,Not satisfied with the resolution.,Rajesh Nair,CMP-202603-5211
+89,9c051f6a-10b4-4877-8bb0-7ff36ccc6981,3,Resolved but took longer than expected.,Vivek Srivastava,CMP-202603-5214
+90,914fa099-b7a3-49d8-817e-2e600d26fbc4,3,Resolved but took longer than expected.,Vivek Srivastava,CMP-202603-5219
+91,d8b09a6a-4667-46ba-b532-0b2a71f60251,2,Not satisfied with the resolution.,Sunita Patel,CMP-202603-5221
+92,a33853fd-7bb2-444f-a238-294365e62069,4,Issue resolved promptly.,Rajesh Nair,CMP-202604-5223
+93,e48fc1a9-0c8c-4723-86b4-ad95b8628592,3,Resolved but took longer than expected.,Deepak Verma,CMP-202604-5224
+94,ff730fed-d845-4345-92cb-55bf1ff56c80,4,Issue resolved promptly.,Sunita Patel,CMP-202604-5227
+95,faba94f5-69bd-4630-bba8-df1ffb7e45e9,1,Not satisfied with the resolution.,Geeta Chandra,CMP-202604-5232
+96,cffc6875-b06d-4434-bb76-1223f6e2d6ba,3,Resolved but took longer than expected.,Priya Sharma,CMP-202604-5235
+97,4237c8fa-65ad-4378-8362-cd0a0f7cc8d3,5,Issue resolved promptly.,Kiran Desai,CMP-202604-5239
+98,14c42e71-125b-4252-9c20-ceb76af9b2ff,4,Issue resolved promptly.,Suresh Pillai,CMP-202604-5241
+99,721c5e36-aca9-4c45-9f7c-b01fb7f89c22,5,Issue resolved promptly.,Swati Bhatt,CMP-202604-5242
+100,aa886f61-ff95-45a9-9853-a7cc1b9fa190,5,Issue resolved promptly.,Manoj Tiwari,CMP-202604-5243
+101,cf3a7bec-24db-43fa-9bbf-55548927acb1,4,Issue resolved promptly.,Rajesh Nair,CMP-202604-5244
+102,58e8e0c0-9de6-425c-b947-38c14e7b8a85,2,Not satisfied with the resolution.,Sunita Patel,CMP-202605-5245
+103,29b1c3af-0658-46a5-b9fd-dd5145ad940c,3,Resolved but took longer than expected.,Vivek Srivastava,CMP-202605-5248
+104,c15dc680-081f-44b7-91ac-a75ef7d9293b,5,Issue resolved promptly.,Sunita Patel,CMP-202605-5249
+105,5ed1b8c0-9ebf-40a1-99bf-1bfc2ab5a411,4,Issue resolved promptly.,Vikram Mehta,CMP-202605-5250
+106,1f1d5810-783b-4b10-931c-ead324748a88,4,Issue resolved promptly.,Priya Sharma,CMP-202605-5251
+107,089dfb63-4fe5-4859-997b-f3bb8431a1c4,1,Not satisfied with the resolution.,Rahul Gupta,CMP-202605-5253
+108,74b99473-62b1-44ec-aaf3-84cad5f2f80e,3,Resolved but took longer than expected.,Neha Joshi,CMP-202605-5255
+109,5c4627de-9a66-443d-92a0-24836e72a013,5,Issue resolved promptly.,Kiran Desai,CMP-202605-5257
+110,60e41c9e-eaee-4744-8974-59eb6b86653c,4,Issue resolved promptly.,Suresh Pillai,CMP-202605-5258
+111,c0c75973-29bd-41e5-988b-840d6068d56f,5,Issue resolved promptly.,Vikram Mehta,CMP-202605-5263
+112,78da5685-2112-4e24-be10-1571182ce3bf,3,Resolved but took longer than expected.,Amit Kumar,CMP-202605-5264
+113,5c596ced-bb8b-45eb-86d2-7d1bbe1f4168,3,Resolved but took longer than expected.,Rahul Gupta,CMP-202605-5266
+114,b4a5ab94-0fa9-47ef-aa6b-88a48540d1c6,3,Resolved but took longer than expected.,Amit Kumar,CMP-202605-5267

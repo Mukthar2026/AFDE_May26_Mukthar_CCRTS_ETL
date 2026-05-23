@@ -1,0 +1,15 @@
+category_id,category_name,description,is_active,total_complaints
+1,Billing Issues,Payment and billing related complaints,1,23
+2,Service Disruption,Service outages and disruptions,1,14
+3,Product Defects,Defective products and quality issues,1,17
+4,Technical Problems,Technical glitches and errors,1,13
+5,Delivery Delays,Late or missing deliveries,1,16
+6,Account Issues,Account access and management,1,21
+7,Customer Service Complaints,Issues with support staff,1,16
+8,Billing Issues,Payment and billing related complaints,1,17
+9,Service Disruption,Service outages and disruptions,1,25
+10,Product Defects,Defective products and quality issues,1,22
+11,Technical Problems,Technical glitches and errors,1,23
+12,Delivery Delays,Late or missing deliveries,1,27
+13,Account Issues,Account access and management,1,16
+14,Customer Service Complaints,Issues with support staff,1,17

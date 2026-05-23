@@ -1,0 +1,5 @@
+priority,resolution_hours,escalation_hours
+Critical,4,2
+High,24,18
+Medium,48,36
+Low,72,60

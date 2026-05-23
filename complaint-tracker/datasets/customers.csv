@@ -1,0 +1,22 @@
+user_id,name,email,phone,created_at,total_complaints
+03e9b996-e822-4dec-a8ea-7413abe0ac8a,Sunita Patel,customer5@example.com,+91-9800000028,2026-05-21 14:26:06,11
+097dc04f-aef8-4b40-8069-a641468b31f9,Ritu Saxena,customer17@example.com,+91-9800000112,2026-05-21 14:26:06,17
+201f5805-1d2d-4884-82eb-cd1c8afb536b,Geeta Chandra,customer19@example.com,+91-9800000126,2026-05-21 14:26:06,10
+292aacec-6601-4bca-afb9-16b005aba2f6,Suresh Pillai,customer10@example.com,+91-9800000063,2026-05-21 14:26:06,16
+3b10c586-2208-415a-a186-5e2b83b454e1,Arun Mishra,customer18@example.com,+91-9800000119,2026-05-21 14:26:06,16
+5840d426-fc2a-47bd-aa08-406a90066f8e,Rahul Gupta,customer2@example.com,+91-9800000007,2026-05-21 14:26:06,15
+69fd2f60-b602-4cd7-82bc-e65d449368a6,Alice Customer,customer@complainttracker.com,+91-9876543212,2026-05-21 14:25:19,0
+785c977e-33e5-4971-9713-1a1ddd1fe00b,Manoj Tiwari,customer14@example.com,+91-9800000091,2026-05-21 14:26:06,13
+7a467fdc-8686-4108-baf8-7ec8f8d74620,Pooja Agarwal,customer13@example.com,+91-9800000084,2026-05-21 14:26:06,7
+7a91cb8d-7097-4b9e-9232-aef80d314da2,Kiran Desai,customer16@example.com,+91-9800000105,2026-05-21 14:26:06,9
+7e1da683-925e-4b5f-8a16-313ff2614b23,Anita Singh,customer3@example.com,+91-9800000014,2026-05-21 14:26:06,9
+8762f08f-e6ca-44b3-824f-534db5f9224e,Kavita Reddy,customer9@example.com,+91-9800000056,2026-05-21 14:26:06,11
+a7af67ca-7376-4605-a85a-accbd4504f15,Vivek Srivastava,customer20@example.com,+91-9800000133,2026-05-21 14:26:06,15
+bd970e71-438d-4e9d-96f0-3f895756fc0f,Deepak Verma,customer12@example.com,+91-9800000077,2026-05-21 14:26:06,10
+c6ebe63e-5583-479b-8bb1-71812dd93673,Vikram Mehta,customer4@example.com,+91-9800000021,2026-05-21 14:26:06,12
+ce172865-936c-434a-8130-70d001adb814,Priya Sharma,customer1@example.com,+91-9800000000,2026-05-21 14:26:06,14
+d19357e8-7cd0-4ef5-b56a-378d41d1048a,Rajesh Nair,customer8@example.com,+91-9800000049,2026-05-21 14:26:06,16
+d812e33a-291e-4387-a8cf-1d38b73ea477,Swati Bhatt,customer15@example.com,+91-9800000098,2026-05-21 14:26:06,19
+e9471dab-1f58-4f51-8f81-dfb1a8773a77,Neha Joshi,customer7@example.com,+91-9800000042,2026-05-21 14:26:06,13
+ee9d88ec-17e0-4dd8-992d-d3c3649d6c0f,Meena Iyer,customer11@example.com,+91-9800000070,2026-05-21 14:26:06,18
+eebc9b34-4c41-464b-8cb8-96030f597e62,Amit Kumar,customer6@example.com,+91-9800000035,2026-05-21 14:26:06,16
